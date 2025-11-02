@@ -1,20 +1,24 @@
 git init
 instala los archivos necesarios para usar git en un entorno local
+![alt text](image.png)
 
 git clone <url>
 usando un link de un repositorio de git hub podemos clonarlo de forma local
+
 
 git add <archivo>
 agregamos un nuevo archivo particular a los que se le hara commit
 
 git add .: se añaden todos los archivos no añadidos a el commit
+![alt text](image-2.png)
 
 git commit -m "mensaje"
 Guarda los cambios nuevos con un mensaje en el que se indicara que cambios se realizaron como "correccion bug inventarios"
+![alt text](image-3.png)
 
 git status
 Muestra el estado de los archivos como modificados, no rastreado este hace referencia a los que no se incluyen en git
-
+![alt text](image-1.png)
 
 git push
 Envía commits a el git 
